@@ -5,8 +5,6 @@ I am an IT professional with experience in Service desk administration, IT troub
 
 As part of my responsibilities, I collaborate with the SOC team by performing first-level triage of reported issues and potential security incidents before escalation for further investigation. This involves assessing initial information, identifying anomalies, recognizing suspicious activity, and ensuring relevant findings are communicated to the appropriate team. This experience has strengthened my understanding of security incident workflows, incident prioritization, and the importance of timely and accurate escalation.
 
-My technical focus includes SOC operations, SIEM tools, log analysis, endpoint security, threat detection, and incident response. I bring a practical understanding of IT environments and experience supporting the initial stages of incident investigation, contributing to effective security operations and a more resilient IT environment.
-
 ## Objective
 
 My goal is to build on my IT operations experience and collaboration with the SOC team to contribute more extensively to security monitoring, threat detection, and incident response as a SOC Analyst or Cybersecurity Analyst. 
