@@ -46,7 +46,7 @@ My goal is to build on my IT operations experience and collaboration with the SO
 
 ### Cloud
 <div>
-   <img src="https://img.shields.io/badge/-AWS_EC2-FF9900?&style=for-the-badge&logo=amazonec2&logoColor=white" />
+   <img src="https://img.shields.io/badge/-Amazon_AWS_EC2-FF9900?&style=for-the-badge&logo=amazonaws&logoColor=white" />
 </div>
 
 ## Certifications
