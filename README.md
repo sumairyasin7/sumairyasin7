@@ -13,12 +13,12 @@ My goal is to build on my IT operations experience and collaboration with the SO
 
 [Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
 
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
+
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| Dynamic malware analysis                      |Phishing Email Investigation|
-| Email Header Analysis                         |Phishing Email Investigation|
-| IOC (Indicators of Compromise) Extraction     |Phishing Email Investigation|
+| Dynamic malware analysis                      |<a href="https://github.com/sumairyasin7/Phishing-Email-Investigation"> Phishing Email Investigation </a>|
+| Email Header Analysis                         |<a href="https://github.com/sumairyasin7/Phishing-Email-Investigation"> Phishing Email Investigation </a>|
+| IOC (Indicators of Compromise) Extraction     |<a href="https://github.com/sumairyasin7/Phishing-Email-Investigation"> Phishing Email Investigation </a>|
 | Endpoint Security Monitoring                  |Home SOC/ Threat Detection Lab|
 | Cloud VM Deployment and Configuration         |Home SOC/ Threat Detection Lab|
 | SIEM Operations                               |Brute Force Attack Investigation|
@@ -60,6 +60,6 @@ My goal is to build on my IT operations experience and collaboration with the SO
 </div>
 
 ## Projects
-- Phishing email investigation 
+- <a href="https://github.com/sumairyasin7/Phishing-Email-Investigation"> Phishing Email Investigation </a>
 - Home SOC/ Threat Detection Lab
 - Brute Force Attack Investigation
