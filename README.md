@@ -59,6 +59,12 @@ My goal is to build on my IT operations experience and collaboration with the SO
 
 </div>
 
+## BLOG/WRITING
+
+<div>
+<a href="https://medium.com/@sumairyasin7/an-integral-need-for-creating-awareness-in-information-security-efb9aab239bd"> An Integral need for Creating Awareness in Information Security </a>
+</div>   
+
 ## Projects
 - <a href="https://github.com/sumairyasin7/Phishing-Email-Investigation"> Phishing Email Investigation </a>
 - <a href="https://github.com/sumairyasin7/HOME-SOC-THREAT-DETECTION-LAB/tree/main"> Home SOC/ Threat Detection Lab </a>
