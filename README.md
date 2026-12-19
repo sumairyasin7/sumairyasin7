@@ -12,16 +12,18 @@ My technical focus includes SOC operations, SIEM tools, log analysis, endpoint s
 My goal is to build on my IT operations experience and collaboration with the SOC team to contribute more extensively to security monitoring, threat detection, and incident response as a SOC Analyst or Cybersecurity Analyst. 
 
 ## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
+
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
-| Security Automation with Shuffle SOAR         | SOC Automation Lab|
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Case Management with TheHive                  | SOC Automation Lab|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+| Dynamic malware analysis                      |Phishing Email Investigation|
+| Email Header Analysis                         |Phishing Email Investigation|
+| IOC (Indicators of Compromise) Extraction     |Phishing Email Investigation|
+| Endpoint Security Monitoring                  |Home SOC/ Threat Detection Lab|
+| Cloud VM Deployment and Configuration         |Home SOC/ Threat Detection Lab|
+| SIEM Operations                               |Brute Force Attack Investigation|
+| Log Analysis                                  |Brute Force Attack Investigation|
+| Incident Investigation                        |Brute Force Attack Investigation|
 
 ## Tools
 [Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
