@@ -1,14 +1,15 @@
 # Hello, I'm Sumair
 <a href="https://www.linkedin.com/in/sumair-yasin-baig-3922aa147/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-[Brief Introduction - Remove this afterwards]
+I am an IT professional with experience in Service desk administration, IT troubleshooting, user account administration, access management, and incident resolution. My background provides a strong foundation in IT operations, system availability, access controls, and incident management.
 
-I am a recent graduate with a profound interest in technology and a dedication to solving complex problems.
+As part of my responsibilities, I collaborate with the SOC team by performing first-level triage of reported issues and potential security incidents before escalation for further investigation. This involves assessing initial information, identifying anomalies, recognizing suspicious activity, and ensuring relevant findings are communicated to the appropriate team. This experience has strengthened my understanding of security incident workflows, incident prioritization, and the importance of timely and accurate escalation.
+
+My technical focus includes SOC operations, SIEM tools, log analysis, endpoint security, threat detection, and incident response. I bring a practical understanding of IT environments and experience supporting the initial stages of incident investigation, contributing to effective security operations and a more resilient IT environment.
 
 ## Objective
-[Provide Objective - Remove this afterwards]]
 
-My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+My goal is to build on my IT operations experience and collaboration with the SOC team to contribute more extensively to security monitoring, threat detection, and incident response as a SOC Analyst or Cybersecurity Analyst. 
 
 ## Skills
 [Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
