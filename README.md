@@ -11,7 +11,9 @@ My goal is to build on my IT operations experience and collaboration with the SO
 
 ## Skills
 
+[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
 
+Example: | SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
 | Dynamic malware analysis                      |Phishing Email Investigation|
