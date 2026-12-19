@@ -12,15 +12,13 @@ My goal is to build on my IT operations experience and collaboration with the SO
 ## Skills
 
 
-
-
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
 | Dynamic malware analysis                      |<a href="https://github.com/sumairyasin7/Phishing-Email-Investigation"> Phishing Email Investigation </a>|
 | Email Header Analysis                         |<a href="https://github.com/sumairyasin7/Phishing-Email-Investigation"> Phishing Email Investigation </a>|
 | IOC (Indicators of Compromise) Extraction     |<a href="https://github.com/sumairyasin7/Phishing-Email-Investigation"> Phishing Email Investigation </a>|
-| Endpoint Security Monitoring                  |Home SOC/ Threat Detection Lab|
-| Cloud VM Deployment and Configuration         |Home SOC/ Threat Detection Lab|
+| Endpoint Security Monitoring                  |<a href="https://github.com/sumairyasin7/HOME-SOC-THREAT-DETECTION-LAB/tree/main"> Home SOC/ Threat Detection Lab </a>|
+| Cloud VM Deployment and Configuration         |<a href="https://github.com/sumairyasin7/HOME-SOC-THREAT-DETECTION-LAB/tree/main"> Home SOC/ Threat Detection Lab </a>|
 | SIEM Operations                               |Brute Force Attack Investigation|
 | Log Analysis                                  |Brute Force Attack Investigation|
 | Incident Investigation                        |Brute Force Attack Investigation|
@@ -61,5 +59,5 @@ My goal is to build on my IT operations experience and collaboration with the SO
 
 ## Projects
 - <a href="https://github.com/sumairyasin7/Phishing-Email-Investigation"> Phishing Email Investigation </a>
-- Home SOC/ Threat Detection Lab
+- <a href="https://github.com/sumairyasin7/HOME-SOC-THREAT-DETECTION-LAB/tree/main"> Home SOC/ Threat Detection Lab </a>
 - Brute Force Attack Investigation
